@@ -31,11 +31,13 @@ I build AI and research software whose results can be checked by compilers, test
 
 ## What MathCase has verified
 
-- **Lean / Collatz:** a bounded 23-step first-drop result covering **7,507,638 of 8,388,608** residue classes, with descent by ordinary step 37; this is not a convergence proof or a novelty claim.
-- **Weak Schur:** a DRAT-verified anchor showing that any five-coloring of `1..208` must change at least one of 65 specified positions in the known 207-coloring; this is not a minimality claim and does not settle 208.
+- **Lean / Collatz:** a bounded result covering **7,507,638 of 8,388,608** residue classes: at most 14 odd inputs in the first **23 accelerated** steps imply a drop by at most **37 ordinary** steps; this is not a convergence proof or a novelty claim.
+- **Weak Schur:** a DRAT-verified anchor showing that any coloring of `1..208` that avoids monochromatic sums of two distinct numbers must change at least one of 65 specified positions in the known 207-coloring; this is not a minimality claim and does not settle 208.
 - **Erdős–Straus:** an exact finite replay of Dahan's published Theorem 3.9 on **1,000,000** eligible primes, with zero row failures and an independent audit; this is not an asymptotic theorem.
 
 The MathCase repository keeps the source, limits, and replay commands beside each result. The site explains what was checked and what remains open.
+
+- **Hecate contribution:** a bounded optimization contribution to someone else's model measured median process time from **17.84 s to 11.59 s (35% lower)** while matching all tested pixels and voxels across three paired runs. The upstream PR is open, not merged; this is not ownership of the model or a whole-scroll accuracy claim.
 
 ## Technical focus
 
