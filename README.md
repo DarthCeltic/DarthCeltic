@@ -27,7 +27,15 @@ I build AI and research software whose results can be checked by compilers, test
 ## Selected upstream contributions
 
 - **AIFoundry/OpenHW:** [YOLO register-allocation improvement (#61)](https://github.com/aifoundry-org/hf-hackathon/pull/61), plus [Q8_0 kernel optimizations (#115)](https://github.com/aifoundry-org/hf-hackathon/pull/115) and [(#155)](https://github.com/aifoundry-org/hf-hackathon/pull/155).
-- **ScrollPrize/Villa:** [Resolve the active volume's Lasagna dataset (#1439)](https://github.com/ScrollPrize/villa/pull/1439), [handle stalled large HTTP transfers (#1440)](https://github.com/ScrollPrize/villa/pull/1440), and [add ARGUS to community projects (#1896)](https://github.com/ScrollPrize/villa/pull/1896).
+- **ScrollPrize/Villa:** [Resolve the active volume's Lasagna dataset (#1439)](https://github.com/ScrollPrize/villa/pull/1439), [handle stalled large HTTP transfers (#1440)](https://github.com/ScrollPrize/villa/pull/1440), and [add ARGUS to community projects (#1896)](https://github.com/ScrollPrize/villa/pull/1896). For #1440, I rebuilt the low-speed transfer path after maintainer review of the original 118 MB/30-second-timeout failure; it merged Sep 1, 2026. #1896 is the merged ScrollPrize community-project listing for ARGUS.
+
+## What MathCase has verified
+
+- **Lean / Collatz:** a bounded 23-step first-drop result covering **7,507,638 of 8,388,608** residue classes, with descent by ordinary step 37; this is not a convergence proof or a novelty claim.
+- **Weak Schur:** a DRAT-verified anchor showing that any five-coloring of `1..208` must change at least one of 65 specified positions in the known 207-coloring; this is not a minimality claim and does not settle 208.
+- **Erdős–Straus:** an exact finite replay of Dahan's published Theorem 3.9 on **1,000,000** eligible primes, with zero row failures and an independent audit; this is not an asymptotic theorem.
+
+The MathCase repository keeps the source, limits, and replay commands beside each result. The site explains what was checked and what remains open.
 
 ## Technical focus
 
