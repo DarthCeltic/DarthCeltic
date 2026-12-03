@@ -1,48 +1,27 @@
-<p align="center">
-<img width="512" height="512" alt="DarthCeltic Logo" src="https://github.com/user-attachments/assets/1522ccab-f3a4-4b18-b10b-9a2f795654f3" />
-
 # Ryan J. Gurganious
 
-**AI systems engineer | Agentic AI · ML infrastructure · Edge AI/RISC-V · Research software**
+**AI systems engineer · North Carolina · Open to remote roles**
 
-I build AI and research software whose results can be checked by compilers, tests, hardware, and reproducible evidence. **Open to engineering opportunities** in AI systems, ML infrastructure, inference, edge AI, and research software.
-
-*Nov 2026: MathCase is public — a provenance-first formal mathematics system (Lean 4). ARGUS is public. Core work: Determinex, correctness infrastructure for AI-assisted engineering.*
+I build tools that check AI-generated work. In Determinex, a candidate program can compile and still fail when a test checks its output. In MathCase, you can change one input, rerun the checker and see exactly why the answer changed. I’m interested in AI evaluation, developer tools and ML infrastructure.
 
 [Portfolio](https://darthceltic.github.io/) · [LinkedIn](https://www.linkedin.com/in/ryan-gurganious/) · [Email](mailto:darthceltic1985@gmail.com)
 
-## Awards
+## Work other people have reviewed
 
-- **Winner, Most Validated Model Ports** — AIFoundry × OpenHW CORE-ET Hackathon, 2026: 16 model variants across 15 families. Also placed **5th** for Llama 3.2 1B at 13.68 tok/s on ET-SoC1. [Organizer recap](https://blog.aifoundry.org/p/the-people-the-drama-the-kernels).
-- **Excellent Award, Agentic AI track** — AMD AI DevMaster, 2026. [AMD recap](https://www.amd.com/en/developer/resources/technical-articles/2026/lessons-from-the-amd-devmaster-hackathon.html).
-- **$250 Progress Prize** — Vesuvius Challenge, 2026, for VC3D agent-bridge fixes. [Official results](https://scrollprize.org/winners).
+- **RISC-V model porting.** I won Most Validated Model Ports at AIFoundry × OpenHW CORE-ET with 16 variants across 15 model families on ET-SoC1 hardware. My YOLO contribution let the compiler allocate the accumulator registers. The organizers recorded a 2.86-second board run. [Organizer recap](https://blog.aifoundry.org/p/the-people-the-drama-the-kernels) · [Merged kernel change](https://github.com/aifoundry-org/hf-hackathon/pull/61)
+- **Research software reliability.** A 118 MB scroll segment downloaded successfully with curl, but VC3D reported it missing. I separated slow transfers from stalled ones and fixed how the agent bridge selects a volume. The Vesuvius Challenge awarded the fixes an August Progress Prize. [Transfer fix and review](https://github.com/ScrollPrize/villa/pull/1440) · [Volume fix](https://github.com/ScrollPrize/villa/pull/1439) · [Official results](https://scrollprize.org/winners)
+- **AI engineering awards.** AMD named team DarthCeltic an Excellent Award recipient in its Agentic AI track. Daine Ball and I also shared a September Vesuvius Progress Prize for single-pass Hecate inference. On one retained CT field, the paired-output run took 35% less time and matched every tested output pixel and voxel across three pairs. [AMD results](https://www.amd.com/en/developer/resources/technical-articles/2026/lessons-from-the-amd-devmaster-hackathon.html) · [Hecate measurements](https://huggingface.co/scrollprize/hecate/discussions/1) · [Prize listing](https://scrollprize.org/winners)
 
-## Selected work
+My upstream work includes 12 merged pull requests across the AIFoundry hackathon and ScrollPrize Villa repositories, covering code, tests, CI and documentation. [AIFoundry merges](https://github.com/aifoundry-org/hf-hackathon/pulls?q=is%3Apr+is%3Amerged+author%3ADarthCeltic) · [Villa merges](https://github.com/ScrollPrize/villa/pulls?q=is%3Apr+is%3Amerged+author%3ADarthCeltic)
 
-- **[Determinex](https://darthceltic.github.io/determinex/)** — Open-source, local-first coding agent that uses compiler and test-suite results as correctness oracles. [AGPL-3.0-or-later](https://github.com/DarthCeltic/Determinex/blob/main/LICENSE).
-- **[MathCase](https://darthceltic.github.io/mathcase/)** — Provenance-first system for proposing, verifying (Lean 4 kernel plus axiom audit), and explaining mathematical proofs, with every result preserved in an independently reviewable dossier. Public since Oct 30, 2026. [Repo](https://github.com/DarthCeltic/MathCase) · [Apache-2.0](https://github.com/DarthCeltic/MathCase/blob/main/LICENSE).
-- **[ARGUS](https://darthceltic.github.io/argus/)** — Provenance-aware workbench for Herculaneum CT research workflows, including data, geometry, rendering, and reproducibility tools.
-- **[Herculaneum Scroll Tools](https://github.com/DarthCeltic/herculaneum-scroll-tools)** — Tools for dual-energy ink-contrast analysis and cross-scan registration.
+## Projects you can try
 
-## Selected upstream contributions
-
-- **AIFoundry/OpenHW:** [YOLO register-allocation improvement (#61)](https://github.com/aifoundry-org/hf-hackathon/pull/61), plus [Q8_0 kernel optimizations (#115)](https://github.com/aifoundry-org/hf-hackathon/pull/115) and [(#155)](https://github.com/aifoundry-org/hf-hackathon/pull/155).
-- **ScrollPrize/Villa:** [Resolve the active volume's Lasagna dataset (#1439)](https://github.com/ScrollPrize/villa/pull/1439), [handle stalled large HTTP transfers (#1440)](https://github.com/ScrollPrize/villa/pull/1440), and [add ARGUS to community projects (#1896)](https://github.com/ScrollPrize/villa/pull/1896). For #1440, I rebuilt the low-speed transfer path after maintainer review of the original 118 MB/30-second-timeout failure; it merged Sep 1, 2026. #1896 is the merged ScrollPrize community-project listing for ARGUS.
-
-## What MathCase has verified
-
-- **Lean / Collatz:** a bounded result covering **7,507,638 of 8,388,608** residue classes: at most 14 odd inputs in the first **23 accelerated** steps imply a drop by at most **37 ordinary** steps; this is not a convergence proof or a novelty claim.
-- **Weak Schur:** a DRAT-verified anchor showing that any coloring of `1..208` that avoids monochromatic sums of two distinct numbers must change at least one of 65 specified positions in the known 207-coloring; this is not a minimality claim and does not settle 208.
-- **Erdős–Straus:** an exact finite replay of Dahan's published Theorem 3.9 on **1,000,000** eligible primes, with zero row failures and an independent audit; this is not an asymptotic theorem.
-
-The MathCase repository keeps the source, limits, and replay commands beside each result. The site explains what was checked and what remains open.
-
-- **Hecate contribution:** a bounded optimization contribution to someone else's model measured median process time from **17.84 s to 11.59 s (35% lower)** while matching all tested pixels and voxels across three paired runs. The upstream PR is open, not merged; this is not ownership of the model or a whole-scroll accuracy claim.
-
-## Technical focus
-
-Agent verification · model/runtime integration · inference performance · RISC-V/VPU optimization · scientific computing · CT-volume workflows · reproducible research software
+| Project | What to look at |
+| --- | --- |
+| **Determinex** | Run `python verify.py` from the checkout. The offline check accepts a working program, rejects a wrong answer and catches a damaged reference. The fixtures show exactly what the check covers. [Source and demo](https://github.com/DarthCeltic/Determinex#run-the-offline-verification) |
+| **MathCase** | Connect the public Model Context Protocol server and check a fraction identity. Increase one denominator by one and the verdict flips. For formal proof work, the repository also provides a Lean replay of a bounded Collatz descent result. [MCP example](https://github.com/DarthCeltic/MathCase/blob/main/docs/hosted-mcp.md) · [Lean statement and replay](https://github.com/DarthCeltic/MathCase/tree/main/reproduction/collatz-parity-envelopes-2026-11-v1) |
+| **ARGUS** | Inspect how a scroll CT workflow tracks its inputs, distinguishes simulated data from inference and records failure. A local MCP connector lets an assistant inspect state and propose a plan for the operator. [Workbench and offline demo](https://github.com/DarthCeltic/argus) · [Connector](https://github.com/DarthCeltic/argus/blob/main/argus/connect/mcp_server.py) |
 
 ## Earlier career
 
-Before moving into software and AI systems work, I spent 17 years at the Social Security Administration in claims adjudication, staff training, and labor leadership—work grounded in evidence, privacy, and high-consequence service delivery.
+I spent 17 years at the Social Security Administration in claims adjudication, staff training and labor leadership. That experience shapes the question I ask of every automated decision I work on. What evidence can someone inspect when a result looks wrong?
