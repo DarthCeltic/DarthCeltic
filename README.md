@@ -27,3 +27,5 @@ My upstream work includes 12 merged pull requests across the AIFoundry hackathon
 ## Earlier career
 
 I spent 17 years at the Social Security Administration in claims adjudication, staff training and labor leadership. That experience shapes the question I ask of every automated decision I work on. What evidence can someone inspect when a result looks wrong?
+
+[![AI-Atlas](https://getaiatlas.com/api/badge/DarthCeltic)](https://getaiatlas.com/u/DarthCeltic)
